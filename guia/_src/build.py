@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Gera as páginas do guia (PT/EN/ES): guia/<lang>/index.html e guia/<lang>/modelos/index.html.
+"""Gera as páginas do guia (PT/EN/ES): guia/<lang>/index.html e guia/<lang>/arckhe-modelos/index.html.
 
 Uso:  python3 guia/_src/build.py
 Conteúdo: MODELOS e T abaixo. Estilo: guia/_src/head.html (CSS do padrêo ARCKHÉ) + foot.html.
@@ -164,7 +164,7 @@ T = {
           ("O repositório", "Fichas, regras e prompts em Markdown.", '<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/modelos</span>')],
   "g_chip": "Guia de uso · passo a passo", "g_h": "Como usar no dia a dia", "g_sub": "Da consulta rápida até transformar o catálogo numa skill.",
   "steps": [("Consulte a pilha", "A tabela do README é a orientaçêo rápida. Na dúvida, abra a ficha do modelo.",
-             '<span class="k">cat</span> README.md               <span class="c"># pilha por tarefa + regras</span>\n<span class="k">cat</span> modelos/opus-5-5.md     <span class="c"># ficha: melhor para, evitar para, esforço</span>'),
+             '<span class="k">cat</span> README.md               <span class="c"># pilha por tarefa + regras</span>\n<span class="k">cat</span> arckhe-modelos/opus-5-5.md     <span class="c"># ficha: melhor para, evitar para, esforço</span>'),
             ("Use um padrêo pronto", "Para fluxos com mais de um modelo, copie o prompt correspondente.",
              'prompts/planejar-executar.md     <span class="c"># Astra planeja → Sol executa</span>\nprompts/segunda-opiniao.md       <span class="c"># Astra propõe → Opus 5.5 revisa</span>\nprompts/orquestrador-workers.md  <span class="c"># Opus 5.5 distribui → Sol/Luna fazem</span>\nprompts/tarefa-bracal.md         <span class="c"># Luna em lote, sem ambiguidade</span>'),
             ("Registre o que observar", "Uma linha por observaçêo, mais recente no topo. É isso que torna a regra da lua de mel prática.",
@@ -233,7 +233,7 @@ T = {
           ("The repository", "Model cards, rules and prompts in Markdown (written in Portuguese).", '<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/modelos</span>')],
   "g_chip": "How to use · step by step", "g_h": "Day-to-day use", "g_sub": "From a quick lookup to turning the catalog into a skill.",
   "steps": [("Check the stack", "The README table is the quick reference. When in doubt, open the model's card.",
-             '<span class="k">cat</span> README.md               <span class="c"># stack per task + rules</span>\n<span class="k">cat</span> modelos/opus-5-5.md     <span class="c"># card: best for, avoid for, effort</span>'),
+             '<span class="k">cat</span> README.md               <span class="c"># stack per task + rules</span>\n<span class="k">cat</span> arckhe-modelos/opus-5-5.md     <span class="c"># card: best for, avoid for, effort</span>'),
             ("Use a ready-made pattern", "For flows with more than one model, copy the matching prompt.",
              'prompts/planejar-executar.md     <span class="c"># Astra plans → Sol executes</span>\nprompts/segunda-opiniao.md       <span class="c"># Astra proposes → Opus 5.5 reviews</span>\nprompts/orquestrador-workers.md  <span class="c"># Opus 5.5 splits work → Sol/Luna do it</span>\nprompts/tarefa-bracal.md         <span class="c"># Luna in batch, no ambiguity</span>'),
             ("Log what you observe", "One line per observation, newest on top. This is what makes the honeymoon rule practical.",
@@ -301,7 +301,7 @@ T = {
           ("El repositorio", "Fichas, reglas y prompts en Markdown (escritos en portugués).", '<span class="k">git clone</span> <span class="s">https://github.com/linnoff88-dev/modelos</span>')],
   "g_chip": "Guía de uso · paso a paso", "g_h": "Cómo usarlo en el día a día", "g_sub": "De la consulta rápida a convertir el catálogo en una skill.",
   "steps": [("Consulta el stack", "La tabla del README es la orientación rápida. Ante la duda, abre la ficha del modelo.",
-             '<span class="k">cat</span> README.md               <span class="c"># stack por tarea + reglas</span>\n<span class="k">cat</span> modelos/opus-5-5.md     <span class="c"># ficha: mejor para, evitar para, esfuerzo</span>'),
+             '<span class="k">cat</span> README.md               <span class="c"># stack por tarea + reglas</span>\n<span class="k">cat</span> arckhe-modelos/opus-5-5.md     <span class="c"># ficha: mejor para, evitar para, esfuerzo</span>'),
             ("Usa un patrón listo", "Para flujos con más de un modelo, copia el prompt correspondiente.",
              'prompts/planejar-executar.md     <span class="c"># Astra planifica → Sol ejecuta</span>\nprompts/segunda-opiniao.md       <span class="c"># Astra propone → Opus 5.5 revisa</span>\nprompts/orquestrador-workers.md  <span class="c"># Opus 5.5 reparte → Sol/Luna ejecutan</span>\nprompts/tarefa-bracal.md         <span class="c"># Luna en lote, sin ambigüedad</span>'),
             ("Registra lo que observes", "Una línea por observación, la más reciente arriba. Eso hace práctica la regla de la luna de miel.",
@@ -337,7 +337,7 @@ def rel(depth):                       # caminho relativo até guia/
     return "../" * depth
 
 def page_url(lang, kind):
-    return lang_prefix(lang) + ("modelos/" if kind == "modelos" else "")
+    return lang_prefix(lang) + ("arckhe-modelos/" if kind == "modelos" else "")
 
 def head(lang, kind, depth):
     t = T[lang]
@@ -349,7 +349,7 @@ def head(lang, kind, depth):
 def nav(lang, kind, depth):
     t = T[lang]; r = rel(depth); here = r + lang_prefix(lang)
     main = here if kind == "modelos" else ""
-    links = [(here + "modelos/", t["nav"][0]), (main + "#pilha", t["nav"][1]), (main + "#guia", t["nav"][2]), (main + "#padroes", t["nav"][3]), (here + "esforco/", t["nav"][4])]
+    links = [(here + "arckhe-modelos/", t["nav"][0]), (main + "#pilha", t["nav"][1]), (main + "#guia", t["nav"][2]), (main + "#padroes", t["nav"][3]), (here + "esforco/", t["nav"][4])]
     sec = "\n".join(f'    <a class="sec" href="{h}">{n}</a>' for h, n in links)
     langs = " ".join(
         f'<a class="{"on" if l == lang else ""}" href="{r}{page_url(l, kind)}" hreflang="{HTML_LANG[l]}" lang="{HTML_LANG[l]}">{l.upper()}</a>'
@@ -399,7 +399,7 @@ def short_stack(t):
 def main_page(lang):
     t = T[lang]; depth = 0 if lang == "pt" else 1; r = rel(depth)
     q = "".join(
-        f'<a class="qcard" href="modelos/#{m["id"]}"><span class="n">{m["emoji"]} {m["nome"]}</span>'
+        f'<a class="qcard" href="arckhe-modelos/#{m["id"]}"><span class="n">{m["emoji"]} {m["nome"]}</span>'
         f'<span class="r{" out" if m["out"] else ""}">{m["role"][lang]}</span><p>{m["one"][lang]}</p></a>'
         for m in MODELOS)
     stack = "".join(f'<div class="card"><div class="num">{n}</div><h3>{h}</h3><p>{p}</p></div>' for n, h, p in t["stack"])
@@ -419,7 +419,7 @@ def main_page(lang):
       <h1>{t["h1"]}</h1>
       <p class="lead">{t["lead"]}</p>
       <div class="cta">
-        <a class="btn" href="modelos/">{t["cta1"]}</a>
+        <a class="btn" href="arckhe-modelos/">{t["cta1"]}</a>
         <a class="btn ghost" href="#guia">{t["cta2"]}</a>
       </div>
     </div>
@@ -536,5 +536,5 @@ if __name__ == "__main__":
         base = ROOT / lang_prefix(lang)
         (base / "modelos").mkdir(parents=True, exist_ok=True)
         (base / "index.html").write_text(main_page(lang))
-        (base / "modelos/index.html").write_text(models_page(lang))
+        (base / "arckhe-modelos/index.html").write_text(models_page(lang))
         print("ok", lang)

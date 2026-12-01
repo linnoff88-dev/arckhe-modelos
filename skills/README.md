@@ -1,6 +1,6 @@
 # Transformar este catálogo em skill
 
-As fichas em `modelos/` têm frontmatter padronizado (`status`, `melhor_para`, `evitar_para`,
+As fichas em `arckhe-modelos/` têm frontmatter padronizado (`status`, `melhor_para`, `evitar_para`,
 `esforco_recomendado`), entêo uma skill pode ser derivada direto delas.
 
 ## Rascunho pronto

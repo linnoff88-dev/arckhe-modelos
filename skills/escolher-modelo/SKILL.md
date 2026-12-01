@@ -5,7 +5,7 @@ description: Escolhe o modelo de IA (Claude, GPT-6, Grok) certo para uma tarefa 
 
 # Escolher modelo
 
-Fonte da verdade: `~/projetos/modelos` (README + `modelos/*.md`). Se divergir, o repo vence.
+Fonte da verdade: `~/projetos/modelos` (README + `arckhe-modelos/*.md`). Se divergir, o repo vence.
 
 ## Procedimento
 1. Classifique a tarefa pelo **passo mais difícil**:

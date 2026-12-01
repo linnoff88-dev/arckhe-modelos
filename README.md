@@ -1,8 +1,8 @@
 ï»¿# ê°Å¸Â§Â­ Qual Modelo de IA Usar
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -14,7 +14,7 @@ Muitos modelos chegaram ao mesmo tempo. A resposta prêÂ¡tica êÂ© simpl
 **use o melhor modelo para cada tarefa, sem lealdade a nenhuma plataforma.**
 
 ê°Å¸ââ **Guia:** [PortuguêÂªs](https://linnoff88-dev.github.io/arckhe-/guia/) êÂ· [English](https://linnoff88-dev.github.io/arckhe-/guia/en/) êÂ· [EspaêÂ±ol](https://linnoff88-dev.github.io/arckhe-/guia/es/)
-ê°Å¸Â§Â© **Modelos explicados de forma simples:** [PT](https://linnoff88-dev.github.io/arckhe-/guia/modelos/) êÂ· [EN](https://linnoff88-dev.github.io/arckhe-/guia/en/modelos/) êÂ· [ES](https://linnoff88-dev.github.io/arckhe-/guia/es/modelos/)
+ê°Å¸Â§Â© **Modelos explicados de forma simples:** [PT](https://linnoff88-dev.github.io/arckhe-/guia/arckhe-modelos/) êÂ· [EN](https://linnoff88-dev.github.io/arckhe-/guia/en/arckhe-modelos/) êÂ· [ES](https://linnoff88-dev.github.io/arckhe-/guia/es/arckhe-modelos/)
 
 ---
 
@@ -80,7 +80,7 @@ PrêÂ³xima revisêÂ£o: **2026-09-30**.
 | Queroê¢â¬Â¦ | Abra |
 |---|---|
 | Decidir rêÂ¡pido | a tabela acima |
-| Detalhe de um modelo | [`modelos/`](modelos/) ê¢â¬â uma ficha por modelo (YAML: status, melhor para, evitar para, esforêÂ§o) |
+| Detalhe de um modelo | [`arckhe-modelos/`](arckhe-modelos/) ê¢â¬â uma ficha por modelo (YAML: status, melhor para, evitar para, esforêÂ§o) |
 | Ver dados de esforêÂ§o (Opus 5.5 êâ Astra, com grêÂ¡ficos) | [guia/esforco/](https://linnoff88-dev.github.io/arckhe-/guia/esforco/) êÂ· [`referencias/padroes-esforco-2026-09-24.md`](referencias/padroes-esforco-2026-09-24.md) ê¢â¬â referêÂªncia, nêÂ£o regra |
 | Usar dois modelos juntos | [`prompts/`](prompts/) ê¢â¬â planejarê¢â âexecutar, segunda opiniêÂ£o, orquestrador+workers, tarefa braêÂ§al |
 | Entender as regras | [`regras.md`](regras.md) ê¢â¬â sem lealdade, lua de mel, cota por resultado, um agente por pasta, teste de 30 min |
@@ -98,6 +98,6 @@ O guia (landing) êÂ© gerado por `python3 guia/_src/build.py` ê¢â¬â
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
