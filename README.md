@@ -8,7 +8,7 @@ Muitos modelos chegaram ao mesmo tempo. A resposta prática é simples:
 **use o melhor modelo para cada tarefa, sem lealdade a nenhuma plataforma.**
 
 📖 **Guia:** [Português](https://linnoff88-dev.github.io/arckhe-modelos/guia/) · [English](https://linnoff88-dev.github.io/arckhe-modelos/guia/en/) · [Español](https://linnoff88-dev.github.io/arckhe-modelos/guia/es/)
-🧩 **Modelos explicados de forma simples:** [PT](https://linnoff88-dev.github.io/arckhe-modelos/guia/arckhe-modelos/) · [EN](https://linnoff88-dev.github.io/arckhe-modelos/guia/en/arckhe-modelos/) · [ES](https://linnoff88-dev.github.io/arckhe-modelos/guia/es/arckhe-modelos/)
+🧩 **Modelos explicados de forma simples:** [PT](https://linnoff88-dev.github.io/arckhe-modelos/guia/) · [EN](https://linnoff88-dev.github.io/arckhe-modelos/guia/en/) · [ES](https://linnoff88-dev.github.io/arckhe-modelos/guia/es/)
 
 ---
 
